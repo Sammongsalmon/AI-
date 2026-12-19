@@ -1,0 +1,14 @@
+{
+  "app": "크랙 뷰어•발췌기",
+  "code": 93,
+  "name": "93",
+  "url": "https://drive.google.com/uc?export=download&id=12wnpwItZykyM7KJ5FTiNVX1c5wSnU2xK",
+  "page": "https://drive.google.com/drive/folders/1yqnjRKgbni-Spue5ODoaBA6MuZ1efHvl",
+  "notes": [
+    {"v": 93, "t": "OOC 수정 창: 이름 칸 ✕(전체 지우기), 열 때 커서 자동으로 안 들어감, 선택 취소는 아래 줄로"},
+    {"v": 92, "t": "OOC 꾹 눌러 선택 → 폴더로 · 삭제, 여러 개 담을 때 진행 표시, 별 고정 · 연필로 이름과 본문 함께 수정"},
+    {"v": 92, "t": "크랙 ☰ 메뉴 칸을 두 칸으로 — 채팅방 목록이 더 많이 보여요"},
+    {"v": 90, "t": "OOC 보관함: 직접 추가 · 채팅에서 OOC 찾아 담기 · 폴더, 그대로 다시 보낸 OOC는 또 담지 않음"},
+    {"v": 89, "t": "뷰어 설정에 「이 방 링크 복사」 — 먼백업 프사를 방마다 연결할 때 써요"}
+  ]
+}
