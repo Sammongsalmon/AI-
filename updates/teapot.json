@@ -1,0 +1,37 @@
+{
+  "app": "티팟 뷰어",
+  "code": 22,
+  "name": "22",
+  "url": "https://drive.google.com/uc?export=download&id=1bZmpw60ro12TwRcp39uoQIgEPek-zGRT",
+  "page": "https://drive.google.com/drive/folders/1yqnjRKgbni-Spue5ODoaBA6MuZ1efHvl",
+  "notes": [
+    {
+      "v": 22,
+      "t": "새 버전이 나오면 앱에서 알려 줘요"
+    },
+    {
+      "v": 22,
+      "t": "OOC 보관함: 직접 추가 · 채팅에서 찾아 담기 · 폴더"
+    },
+    {
+      "v": 22,
+      "t": "OOC 꾹 눌러 선택 → 폴더로 · 삭제"
+    },
+    {
+      "v": 22,
+      "t": "OOC 이름과 본문을 연필 하나로 수정"
+    },
+    {
+      "v": 22,
+      "t": "같은 OOC 다시 보내도 중복으로 안 담겨요"
+    },
+    {
+      "v": 21,
+      "t": "턴 이동 단추가 바로 이동해요"
+    },
+    {
+      "v": 20,
+      "t": "스크린샷 형광펜 칠한 줄 끝 글자가 다음 줄로 넘어가던 것 고침"
+    }
+  ]
+}
