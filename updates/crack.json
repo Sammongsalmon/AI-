@@ -1,10 +1,14 @@
 {
   "app": "크랙 뷰어•발췌기",
-  "code": 96,
-  "name": "96",
-  "url": "https://drive.google.com/uc?export=download&id=1CUKvXuyVOV4m9N8DZe_7Di_jOLsdtX2b",
+  "code": 97,
+  "name": "97",
+  "url": "https://drive.google.com/uc?export=download&id=1W4WTDxdqwOXrHUiwm3IRRpMPl7tWiihN",
   "page": "https://drive.google.com/drive/folders/1yqnjRKgbni-Spue5ODoaBA6MuZ1efHvl",
   "notes": [
+    {
+      "v": 97,
+      "t": "OOC 폴더와 별(고정)이 로컬에도 저장돼서 앱을 다시 깔아도 그대로예요"
+    },
     {
       "v": 96,
       "t": "새 버전이 나오면 앱에서 알려 줘요"
