@@ -1,10 +1,14 @@
 {
   "app": "munitter",
-  "code": 211,
-  "name": "2.11",
-  "url": "",
+  "code": 212,
+  "name": "2.12",
+  "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 212,
+      "t": "업데이트 알림에서 바로 APK 를 받을 수 있어요"
+    },
     {
       "v": 211,
       "t": "배경 테마에서 링크 카드·'게시물 N개 표시' 가 흰색으로 보여요"
@@ -49,5 +53,6 @@
       "v": 208,
       "t": "X 새 화면에 사진 보정·인용 보기·탭 기억 등을 다시 이었어요"
     }
-  ]
+  ],
+  "url_old": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal-oldpkg.apk"
 }
