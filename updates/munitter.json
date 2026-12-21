@@ -1,10 +1,14 @@
 {
   "app": "munitter",
-  "code": 219,
-  "name": "2.19",
+  "code": 220,
+  "name": "2.20",
   "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 220,
+      "t": "테마색이 처음부터 바로 들어가요 (파란색이 잠깐 뜨지 않아요)"
+    },
     {
       "v": 219,
       "t": "사진 테마에서 상단 줄이 갈라져 보이던 것을 고쳤어요"
