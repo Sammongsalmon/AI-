@@ -1,10 +1,14 @@
 {
   "app": "munitter",
-  "code": 212,
-  "name": "2.12",
+  "code": 213,
+  "name": "2.13",
   "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 213,
+      "t": "배경 사진 오버레이가 밝게·어둡게·검정 모드를 따라 색이 바뀌어요"
+    },
     {
       "v": 212,
       "t": "업데이트 알림에서 바로 APK 를 받을 수 있어요"
