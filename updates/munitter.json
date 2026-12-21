@@ -1,10 +1,22 @@
 {
   "app": "munitter",
-  "code": 216,
-  "name": "2.16",
+  "code": 217,
+  "name": "2.17",
   "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 217,
+      "t": "초안에서 불러온 사진도 눌러서 먼이터 보정을 할 수 있어요"
+    },
+    {
+      "v": 217,
+      "t": "보정을 적용하면 첨부 사진이 사라지던 것을 고쳤어요"
+    },
+    {
+      "v": 217,
+      "t": "글 쓸 때 커서가 튀던 것을 고쳤어요"
+    },
     {
       "v": 216,
       "t": "글쓰기 도구줄이 키보드 바로 위에 붙고, 사진이 도구줄 위에 보여요"
