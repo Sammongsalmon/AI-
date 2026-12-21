@@ -1,10 +1,18 @@
 {
   "app": "munitter",
-  "code": 213,
-  "name": "2.13",
+  "code": 214,
+  "name": "2.14",
   "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 214,
+      "t": "사진 위 '수정' 단추는 X 기본 편집기를 열어요 (사진을 누르면 먼이터 보정)"
+    },
+    {
+      "v": 214,
+      "t": "인용 글쓰기에서 도구줄이 키보드 바로 위에 붙어요"
+    },
     {
       "v": 213,
       "t": "배경 사진 오버레이가 밝게·어둡게·검정 모드를 따라 색이 바뀌어요"
