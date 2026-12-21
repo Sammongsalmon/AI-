@@ -1,10 +1,14 @@
 {
   "app": "munitter",
-  "code": 217,
-  "name": "2.17",
+  "code": 218,
+  "name": "2.18",
   "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 218,
+      "t": "글쓰기에서 사진·인용·투표가 글 바로 아래에 붙고, 글이 늘면 밀려 내려가요"
+    },
     {
       "v": 217,
       "t": "초안에서 불러온 사진도 눌러서 먼이터 보정을 할 수 있어요"
