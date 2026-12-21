@@ -1,10 +1,22 @@
 {
   "app": "munitter",
-  "code": 215,
-  "name": "2.15",
+  "code": 216,
+  "name": "2.16",
   "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 216,
+      "t": "글쓰기 도구줄이 키보드 바로 위에 붙고, 사진이 도구줄 위에 보여요"
+    },
+    {
+      "v": 216,
+      "t": "어둡게: 상단바도 남색, 배경 사진·덧칠이 다시 보여요"
+    },
+    {
+      "v": 216,
+      "t": "사진 테마에서 링크 카드가 흰색, 첨부 사진의 '수정'은 깃발 아이콘이에요"
+    },
     {
       "v": 215,
       "t": "사진 든 인용으로 글 쓸 때도 도구줄이 키보드 바로 위에 보여요"
