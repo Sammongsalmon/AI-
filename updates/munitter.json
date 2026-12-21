@@ -1,10 +1,14 @@
 {
   "app": "munitter",
-  "code": 221,
-  "name": "2.21",
+  "code": 222,
+  "name": "2.22",
   "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 222,
+      "t": "쪽지 화면에서도 테마색·눌림색이 처음부터 들어가요"
+    },
     {
       "v": 221,
       "t": "게시글 화면에서 본문을 드래그해도 이어서 복사가 떠요"
