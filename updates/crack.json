@@ -1,10 +1,30 @@
 {
   "app": "크랙 뷰어•발췌기",
-  "code": 97,
-  "name": "97",
-  "url": "https://drive.google.com/uc?export=download&id=1W4WTDxdqwOXrHUiwm3IRRpMPl7tWiihN",
+  "code": 102,
+  "name": "102",
+  "url": "https://drive.google.com/uc?export=download&id=1FFr3_7sIc5aEifOejMLycp9jGU7BT3Lu",
   "page": "https://drive.google.com/drive/folders/1yqnjRKgbni-Spue5ODoaBA6MuZ1efHvl",
   "notes": [
+    {
+      "v": 102,
+      "t": "띄어쓰기만 다른 OOC도 중복으로 보고 안 담아요"
+    },
+    {
+      "v": 100,
+      "t": "OOC 폴더 알약을 꾹 눌러 끌면 순서가 바뀌어요"
+    },
+    {
+      "v": 100,
+      "t": "OOC 폴더 색: 알약이 고른 색으로 칠해지고, 색을 직접 고를 수 있어요"
+    },
+    {
+      "v": 98,
+      "t": "OOC 폴더마다 키워드를 정하면 담길 때 알아서 분류돼요"
+    },
+    {
+      "v": 98,
+      "t": "OOC 설정 추가: 폴더 관리 · 중복 정리 · 담기 전에 확인"
+    },
     {
       "v": 97,
       "t": "OOC 폴더와 별(고정)이 로컬에도 저장돼서 앱을 다시 깔아도 그대로예요"
@@ -32,10 +52,6 @@
     {
       "v": 96,
       "t": "같은 OOC 다시 보내도 중복으로 안 담겨요"
-    },
-    {
-      "v": 96,
-      "t": "여러 개 담을 때 진행 상황 표시"
     }
   ]
 }
