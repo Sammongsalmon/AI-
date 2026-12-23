@@ -1,10 +1,14 @@
 {
   "app": "munitter",
-  "code": 226,
-  "name": "2.26",
+  "code": 227,
+  "name": "2.27",
   "url": "https://raw.githubusercontent.com/Sammongsalmon/AI-/main/updates/munitter-universal.apk",
   "page": "",
   "notes": [
+    {
+      "v": 227,
+      "t": "사진 여러 장 든 글에서 꾹 누르면 '모두 저장'이 함께 떠요"
+    },
     {
       "v": 226,
       "t": "보정 화면에서 스티커가 사진과 어긋나던 것을 고쳤어요"
