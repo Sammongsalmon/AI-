@@ -1,10 +1,18 @@
 {
   "app": "크랙 뷰어•발췌기",
-  "code": 102,
-  "name": "102",
-  "url": "https://drive.google.com/uc?export=download&id=1FFr3_7sIc5aEifOejMLycp9jGU7BT3Lu",
+  "code": 103,
+  "name": "103",
+  "url": "https://drive.google.com/uc?export=download&id=1SO8bes9hv65owrkeE7v5iyY7iaov2lDA",
   "page": "https://drive.google.com/drive/folders/1yqnjRKgbni-Spue5ODoaBA6MuZ1efHvl",
   "notes": [
+    {
+      "v": 103,
+      "t": "이미지 발췌에서도 삭제 · 가리기 · 형광펜을 쓸 수 있어요 — 그대로 내보내기와 발췌기로 넘기기에 모두 반영돼요"
+    },
+    {
+      "v": 103,
+      "t": "글을 드래그해도 복사 메뉴가 안 뜨던 것 고침"
+    },
     {
       "v": 102,
       "t": "띄어쓰기만 다른 OOC도 중복으로 보고 안 담아요"
@@ -44,14 +52,6 @@
     {
       "v": 96,
       "t": "OOC 이름과 본문을 연필 하나로 수정"
-    },
-    {
-      "v": 96,
-      "t": "크랙 ☰ 메뉴 두 줄로 — 채팅방 목록이 더 보여요"
-    },
-    {
-      "v": 96,
-      "t": "같은 OOC 다시 보내도 중복으로 안 담겨요"
     }
   ]
 }
